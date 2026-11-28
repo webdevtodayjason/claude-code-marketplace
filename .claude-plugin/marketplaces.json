@@ -364,6 +364,21 @@
       "homepage": "https://github.com/quant-sentiment-ai/claude-equity-research",
       "verified": false,
       "addedAt": "2025-10-12"
+    },
+    {
+      "id": "100x-engineer-skill",
+      "name": "100x Engineer Skill",
+      "description": "Plan-first skills that verify agent work with tests and formal checks before calling it done",
+      "owner": {
+        "name": "DeadInternetStudios",
+        "url": "https://github.com/DeadInternetStudios"
+      },
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "manifestUrl": "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/.claude-plugin/marketplace.json",
+      "tags": ["skills", "workflow", "planning", "testing", "verification", "development"],
+      "homepage": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "verified": false,
+      "addedAt": "2026-11-28"
     }
   ]
 }
